@@ -6,6 +6,5 @@ import { Component } from '@angular/core';
   styleUrl: './button.component.scss'
 })
 export class ButtonComponent {
-
-    textButton: string = "Login"; 
+    textButton: string = "Login demais"; 
 }
